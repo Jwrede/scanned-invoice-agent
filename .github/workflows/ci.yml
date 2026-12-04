@@ -1,0 +1,36 @@
+name: ci
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: "23 6 * * 1"
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      matrix:
+        python: ["3.10", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: sudo apt-get update -q && sudo apt-get install -y --no-install-recommends poppler-utils
+      - run: pip install -e .[dev]
+      - name: tests (scan simulation, checks, gate, recordings replayed, no LLM)
+        run: pytest -v
+      - name: measurement replay must reproduce the committed results
+        run: |
+          scanned-invoice measure --mode replay --out /tmp/results > /dev/null
+          diff -u results/summary.json /tmp/results/summary.json
+          for p in clean office fax; do diff -u results/$p.jsonl /tmp/results/$p.jsonl; done
+          diff -u results/summary.md /tmp/results/summary.md
+      - name: example (intake of three fax scans with a second reading, audit log)
+        run: |
+          scanned-invoice intake --scans scans/fax --log /tmp/audit.jsonl \
+            EN16931_Einfach EN16931_Rabatte zugferd_2p0_EXTENDED_Warenrechnung
+          wc -l /tmp/audit.jsonl

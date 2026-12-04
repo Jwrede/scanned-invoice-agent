@@ -1,0 +1,52 @@
+{
+ "model": "haiku",
+ "effort": null,
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "output": {
+  "invoice_number": "471113",
+  "issue_date": "2018-06-13",
+  "type_code": "380",
+  "currency": "EUR",
+  "seller_name": "Lieferant GmbH",
+  "seller_vat_id": "DE123456789",
+  "buyer_name": "Kunden AG Mitte",
+  "order_reference": "2018-471331",
+  "due_date": "2018-07-04",
+  "iban": null,
+  "line_total": "22.00",
+  "allowance_total": null,
+  "charge_total": null,
+  "tax_basis_total": "22.00",
+  "tax_total": "1.54",
+  "grand_total": "33.54",
+  "prepaid_total": null,
+  "due_payable": "23.54",
+  "lines": [
+   {
+    "name": "Schweinesteak (Art-Nr. 4000509864 28, 7 % USt)",
+    "quantity": "4",
+    "net_amount": "22.00"
+   }
+  ],
+  "uncertain_fields": [
+   "grand_total"
+  ]
+ },
+ "pages": 2,
+ "num_turns": 4,
+ "cost_usd": 0.00182391,
+ "duration_ms": 9686,
+ "wall_ms": 11103,
+ "attempts": 1,
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 2096,
+  "cache_creation_input_tokens": 3598,
+  "cache_read_input_tokens": 5591
+ },
+ "key": "55f55f30a1f95229",
+ "doc_id": "EN16931_2_Teilrechnung",
+ "profile": "fax"
+}

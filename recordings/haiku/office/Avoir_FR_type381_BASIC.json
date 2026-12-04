@@ -1,0 +1,57 @@
+{
+ "model": "haiku",
+ "effort": null,
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "output": {
+  "invoice_number": "AV-2017-0005",
+  "issue_date": "2017-11-16",
+  "type_code": "381",
+  "currency": "EUR",
+  "seller_name": "Au bon moulin SARL",
+  "seller_vat_id": "FR11999999998",
+  "buyer_name": "Ma jolie boutique",
+  "order_reference": "PO445",
+  "due_date": "2017-11-16",
+  "iban": null,
+  "line_total": "-218.48",
+  "allowance_total": null,
+  "charge_total": null,
+  "tax_basis_total": "-218.48",
+  "tax_total": "-14.99",
+  "grand_total": "-233.47",
+  "prepaid_total": null,
+  "due_payable": null,
+  "lines": [
+   {
+    "name": "Nougat de l'Abbaye 250g",
+    "quantity": "5",
+    "net_amount": "-20.48"
+   },
+   {
+    "name": "Huile d'olive à l'ancienne",
+    "quantity": "10",
+    "net_amount": "-198.00"
+   }
+  ],
+  "uncertain_fields": [
+   "seller_vat_id"
+  ]
+ },
+ "pages": 1,
+ "num_turns": 3,
+ "cost_usd": 0.00147443,
+ "duration_ms": 7063,
+ "wall_ms": 8693,
+ "attempts": 1,
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1346,
+  "cache_creation_input_tokens": 3728,
+  "cache_read_input_tokens": 5543
+ },
+ "key": "2d89b8853ba1f717",
+ "doc_id": "Avoir_FR_type381_BASIC",
+ "profile": "office"
+}

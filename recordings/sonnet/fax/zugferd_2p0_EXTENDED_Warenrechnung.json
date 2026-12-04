@@ -1,0 +1,90 @@
+{
+ "model": "sonnet",
+ "effort": null,
+ "resolved_models": [
+  "claude-sonnet-5-5"
+ ],
+ "output": {
+  "invoice_number": "R87654321012345",
+  "issue_date": "2018-08-06",
+  "type_code": "380",
+  "currency": "EUR",
+  "seller_name": "MUSTERLIEFERANT GMBH",
+  "seller_vat_id": "DE123456789",
+  "buyer_name": "MUSTER-KUNDE GMBH",
+  "order_reference": null,
+  "due_date": null,
+  "iban": null,
+  "line_total": "457.20",
+  "allowance_total": null,
+  "charge_total": null,
+  "tax_basis_total": "448.99",
+  "tax_total": null,
+  "grand_total": "518.99",
+  "prepaid_total": null,
+  "due_payable": "518.99",
+  "lines": [
+   {
+    "name": null,
+    "quantity": null,
+    "net_amount": null
+   },
+   {
+    "name": null,
+    "quantity": null,
+    "net_amount": null
+   },
+   {
+    "name": null,
+    "quantity": null,
+    "net_amount": null
+   },
+   {
+    "name": null,
+    "quantity": null,
+    "net_amount": null
+   },
+   {
+    "name": null,
+    "quantity": null,
+    "net_amount": null
+   },
+   {
+    "name": null,
+    "quantity": null,
+    "net_amount": null
+   }
+  ],
+  "uncertain_fields": [
+   "currency",
+   "seller_vat_id",
+   "line_total",
+   "tax_basis_total",
+   "grand_total",
+   "due_payable",
+   "allowance_total",
+   "charge_total",
+   "tax_total",
+   "prepaid_total",
+   "order_reference",
+   "due_date",
+   "iban",
+   "lines"
+  ]
+ },
+ "pages": 3,
+ "num_turns": 5,
+ "cost_usd": 0.0367484,
+ "duration_ms": 12106,
+ "wall_ms": 13705,
+ "attempts": 1,
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1602,
+  "cache_creation_input_tokens": 5039,
+  "cache_read_input_tokens": 5644
+ },
+ "key": "b1da598a8d4cca64",
+ "doc_id": "zugferd_2p0_EXTENDED_Warenrechnung",
+ "profile": "fax"
+}

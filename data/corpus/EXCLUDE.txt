@@ -1,0 +1,2 @@
+# Files left out of the measurement, with the reason.
+sample_inofficial_20190125_atgp_factur-x_v_1_0.pdf: the visible PDF (seller "Bei Spiel GmbH") and the embedded XML (seller with FR VAT ID FR11999999998, invoice FA-2017-0010) describe different invoices; none of the XML values occurs in the text layer

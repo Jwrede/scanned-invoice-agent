@@ -1,0 +1,44 @@
+{
+ "model": "haiku",
+ "effort": null,
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "output": {
+  "invoice_number": "471102",
+  "issue_date": "2018-03-05",
+  "type_code": null,
+  "currency": "EUR",
+  "seller_name": "Lieferant GmbH",
+  "seller_vat_id": "DE123456789",
+  "buyer_name": "Kunden AG Mitte",
+  "order_reference": null,
+  "due_date": null,
+  "iban": null,
+  "line_total": "198.00",
+  "allowance_total": null,
+  "charge_total": null,
+  "tax_basis_total": "198.00",
+  "tax_total": "37.62",
+  "grand_total": "235.62",
+  "prepaid_total": null,
+  "due_payable": "235.62",
+  "lines": [],
+  "uncertain_fields": []
+ },
+ "pages": 1,
+ "num_turns": 3,
+ "cost_usd": 0.0014849300000000002,
+ "duration_ms": 6928,
+ "wall_ms": 8338,
+ "attempts": 1,
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1367,
+  "cache_creation_input_tokens": 3728,
+  "cache_read_input_tokens": 5543
+ },
+ "key": "e552362b3bf7ff83",
+ "doc_id": "zugferd_2p0_MINIMUM",
+ "profile": "office"
+}

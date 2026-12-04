@@ -1,0 +1,62 @@
+{
+ "model": "haiku",
+ "effort": null,
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "output": {
+  "invoice_number": "RE-20190610/507",
+  "issue_date": "2019-06-10",
+  "type_code": "380",
+  "currency": "EUR",
+  "seller_name": "Mustang Gnu GmbH",
+  "seller_vat_id": null,
+  "buyer_name": "Theodor Est",
+  "order_reference": "AB321",
+  "due_date": "2019-07-01",
+  "iban": null,
+  "line_total": "496.00",
+  "allowance_total": null,
+  "charge_total": null,
+  "tax_basis_total": "496.00",
+  "tax_total": "75.04",
+  "grand_total": "571.04",
+  "prepaid_total": null,
+  "due_payable": "571.04",
+  "lines": [
+   {
+    "name": "Design (hours): Of a sample invoice",
+    "quantity": "1.00",
+    "net_amount": "160.00"
+   },
+   {
+    "name": "Ballons: various colors, ~2000ml",
+    "quantity": "400.00",
+    "net_amount": "316.00"
+   },
+   {
+    "name": "Hot air „heiße Luft\" (litres)",
+    "quantity": "800.00",
+    "net_amount": "20.00"
+   }
+  ],
+  "uncertain_fields": [
+   "seller_name"
+  ]
+ },
+ "pages": 1,
+ "num_turns": 3,
+ "cost_usd": 0.0013541,
+ "duration_ms": 8348,
+ "wall_ms": 9854,
+ "attempts": 1,
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1730,
+  "cache_creation_input_tokens": 2166,
+  "cache_read_input_tokens": 5550
+ },
+ "key": "cf8c679496311968",
+ "doc_id": "MustangGnuaccountingBeispielRE-20190610_507",
+ "profile": "fax"
+}

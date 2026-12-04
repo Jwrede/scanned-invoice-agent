@@ -1,0 +1,53 @@
+{
+ "model": "haiku",
+ "effort": null,
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "output": {
+  "invoice_number": "00.123.456.7-2018-1",
+  "issue_date": "2018-04-18",
+  "type_code": "575",
+  "currency": "EUR",
+  "seller_name": "MVM Musterhafter Versicherungsverein Musterstadt a.G.",
+  "seller_vat_id": "DE234567891",
+  "buyer_name": "Herrn Max Mustermann",
+  "order_reference": null,
+  "due_date": "2018-05-21",
+  "iban": "DE75123456780000001234",
+  "line_total": "1163.40",
+  "allowance_total": "0.00",
+  "charge_total": "0.00",
+  "tax_basis_total": "1163.40",
+  "tax_total": "0.00",
+  "grand_total": "1163.40",
+  "prepaid_total": "0.00",
+  "due_payable": "1163.40",
+  "lines": [
+   {
+    "name": "Verbundene Wohngebäudeversicherung",
+    "quantity": "1",
+    "net_amount": "1163.40"
+   }
+  ],
+  "uncertain_fields": [
+   "iban",
+   "seller_vat_id"
+  ]
+ },
+ "pages": 3,
+ "num_turns": 5,
+ "cost_usd": 0.0019374000000000001,
+ "duration_ms": 7983,
+ "wall_ms": 9329,
+ "attempts": 1,
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1725,
+  "cache_creation_input_tokens": 5089,
+  "cache_read_input_tokens": 5670
+ },
+ "key": "1c5cc80f18bd5eb1",
+ "doc_id": "EN16931_Sachversicherung_berechneter_Steuersatz",
+ "profile": "fax"
+}

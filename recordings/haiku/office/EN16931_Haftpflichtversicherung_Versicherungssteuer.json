@@ -1,0 +1,55 @@
+{
+ "model": "haiku",
+ "effort": null,
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "output": {
+  "invoice_number": "01.234.567.8-2018-1",
+  "issue_date": "2018-12-06",
+  "type_code": "575",
+  "currency": "EUR",
+  "seller_name": "MVM Musterhafter Versicherungsverein Musterstadt a.G.",
+  "seller_vat_id": "DE234567891",
+  "buyer_name": "Herrn Max Mustermann",
+  "order_reference": null,
+  "due_date": "2018-12-06",
+  "iban": "DE75123456780000001234",
+  "line_total": "50.00",
+  "allowance_total": "0.00",
+  "charge_total": "0.00",
+  "tax_basis_total": "50.00",
+  "tax_total": "0.00",
+  "grand_total": "50.00",
+  "prepaid_total": "0.00",
+  "due_payable": "50.00",
+  "lines": [
+   {
+    "name": "Privathaftpflicht",
+    "quantity": "1",
+    "net_amount": "50.00"
+   },
+   {
+    "name": "Lebensgefährte/in zur Privathaftpflicht",
+    "quantity": "1",
+    "net_amount": "0.00"
+   }
+  ],
+  "uncertain_fields": []
+ },
+ "pages": 3,
+ "num_turns": 5,
+ "cost_usd": 0.00287418,
+ "duration_ms": 7823,
+ "wall_ms": 9193,
+ "attempts": 1,
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1700,
+  "cache_creation_input_tokens": 9835,
+  "cache_read_input_tokens": 5678
+ },
+ "key": "10eb991dade69909",
+ "doc_id": "EN16931_Haftpflichtversicherung_Versicherungssteuer",
+ "profile": "office"
+}

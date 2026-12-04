@@ -1,0 +1,60 @@
+{
+ "model": "haiku",
+ "effort": null,
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "output": {
+  "invoice_number": "FA-2017-0010",
+  "issue_date": "2017-11-13",
+  "type_code": null,
+  "currency": "EUR",
+  "seller_name": "Au bon moulin SARL",
+  "seller_vat_id": "FR11999999998",
+  "buyer_name": "Ma jolie boutique",
+  "order_reference": "PO445",
+  "due_date": "2017-12-13",
+  "iban": "FR2012421242124212421242124",
+  "line_total": "624.90",
+  "allowance_total": null,
+  "charge_total": null,
+  "tax_basis_total": "624.90",
+  "tax_total": "46.25",
+  "grand_total": "671.15",
+  "prepaid_total": "201.00",
+  "due_payable": "470.15",
+  "lines": [
+   {
+    "name": "Nougat de l'Abbaye 250g",
+    "quantity": "20",
+    "net_amount": "81.90"
+   },
+   {
+    "name": "Biscuits aux raisins 300g",
+    "quantity": "15",
+    "net_amount": "48.00"
+   },
+   {
+    "name": "Huile d'olive à l'ancienne",
+    "quantity": "25",
+    "net_amount": "495.00"
+   }
+  ],
+  "uncertain_fields": []
+ },
+ "pages": 1,
+ "num_turns": 3,
+ "cost_usd": 0.0019205000000000001,
+ "duration_ms": 11051,
+ "wall_ms": 12406,
+ "attempts": 1,
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 2239,
+  "cache_creation_input_tokens": 3726,
+  "cache_read_input_tokens": 5540
+ },
+ "key": "44138e6bd2696272",
+ "doc_id": "Facture_FR_BASICWL",
+ "profile": "office"
+}

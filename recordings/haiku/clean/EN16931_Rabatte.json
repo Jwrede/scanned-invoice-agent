@@ -1,0 +1,65 @@
+{
+ "model": "haiku",
+ "effort": null,
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "output": {
+  "invoice_number": "471102",
+  "issue_date": "2018-06-05",
+  "type_code": "380",
+  "currency": "EUR",
+  "seller_name": "Lieferant GmbH",
+  "seller_vat_id": "DE123456789",
+  "buyer_name": "Kunden AG Mitte",
+  "order_reference": "2013-471331",
+  "due_date": "2018-07-04",
+  "iban": null,
+  "line_total": "202.70",
+  "allowance_total": "-14.73",
+  "charge_total": "5.80",
+  "tax_basis_total": "193.77",
+  "tax_total": "21.30",
+  "grand_total": "215.07",
+  "prepaid_total": "-50.00",
+  "due_payable": "165.07",
+  "lines": [
+   {
+    "name": "Kunstrasen grün 3m breit (KR3M)",
+    "quantity": "3",
+    "net_amount": "10.00"
+   },
+   {
+    "name": "Schweinesteak (SFK5)",
+    "quantity": "5",
+    "net_amount": "27.50"
+   },
+   {
+    "name": "Mineralwasser Medium 12 x 1,0l PET (GTRWA5)",
+    "quantity": "20",
+    "net_amount": "109.80"
+   },
+   {
+    "name": "Pfand (PFA5)",
+    "quantity": "20",
+    "net_amount": "55.40"
+   }
+  ],
+  "uncertain_fields": []
+ },
+ "pages": 3,
+ "num_turns": 5,
+ "cost_usd": 0.00291918,
+ "duration_ms": 8358,
+ "wall_ms": 9783,
+ "attempts": 1,
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1833,
+  "cache_creation_input_tokens": 9730,
+  "cache_read_input_tokens": 5628
+ },
+ "key": "096ea95456f01cea",
+ "doc_id": "EN16931_Rabatte",
+ "profile": "clean"
+}

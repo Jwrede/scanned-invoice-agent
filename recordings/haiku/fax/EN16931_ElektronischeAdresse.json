@@ -1,0 +1,77 @@
+{
+ "model": "haiku",
+ "effort": null,
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "output": {
+  "invoice_number": "9314110911/00/M/00/N",
+  "issue_date": "2018-10-01",
+  "type_code": "387",
+  "currency": "EUR",
+  "seller_name": "MUSTER-Autovermietung GmbH",
+  "seller_vat_id": "DE136695976",
+  "buyer_name": "MUSTER-KUNDE GMBH",
+  "order_reference": "8123456789",
+  "due_date": null,
+  "iban": null,
+  "line_total": "286.52",
+  "allowance_total": "0.00",
+  "charge_total": "0.00",
+  "tax_basis_total": "286.52",
+  "tax_total": "54.44",
+  "grand_total": "340.96",
+  "prepaid_total": "0.00",
+  "due_payable": "340.96",
+  "lines": [
+   {
+    "name": "Miettag",
+    "quantity": "2",
+    "net_amount": "173.10"
+   },
+   {
+    "name": "Navigationssystem - Garantie",
+    "quantity": "2",
+    "net_amount": "10.08"
+   },
+   {
+    "name": "Vollkasko",
+    "quantity": "2",
+    "net_amount": "46.20"
+   },
+   {
+    "name": "Minimale Selbstbeteiligung",
+    "quantity": "2",
+    "net_amount": "31.10"
+   },
+   {
+    "name": "Personen-Unfallversicherung",
+    "quantity": "2",
+    "net_amount": "15.96"
+   },
+   {
+    "name": "Choke Upgrade",
+    "quantity": "2",
+    "net_amount": "10.08"
+   }
+  ],
+  "uncertain_fields": [
+   "lines"
+  ]
+ },
+ "pages": 4,
+ "num_turns": 6,
+ "cost_usd": 0.0025022300000000003,
+ "duration_ms": 9666,
+ "wall_ms": 11084,
+ "attempts": 1,
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 2301,
+  "cache_creation_input_tokens": 6472,
+  "cache_read_input_tokens": 5693
+ },
+ "key": "35d17d29d95267f2",
+ "doc_id": "EN16931_ElektronischeAdresse",
+ "profile": "fax"
+}

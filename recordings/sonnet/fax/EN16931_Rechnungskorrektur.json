@@ -1,0 +1,60 @@
+{
+ "model": "sonnet",
+ "effort": null,
+ "resolved_models": [
+  "claude-sonnet-5-5"
+ ],
+ "output": {
+  "invoice_number": "RK21012345",
+  "issue_date": "2018-09-16",
+  "type_code": "384",
+  "currency": "EUR",
+  "seller_name": "MUSTERLIEFERANT GMBH",
+  "seller_vat_id": "DE123456789",
+  "buyer_name": "MUSTER-KUNDE GMBH",
+  "order_reference": "B123456789",
+  "due_date": null,
+  "iban": null,
+  "line_total": "-7.90",
+  "allowance_total": "-0.23",
+  "charge_total": "0.00",
+  "tax_basis_total": "-7.67",
+  "tax_total": "-1.12",
+  "grand_total": "-8.79",
+  "prepaid_total": "0.00",
+  "due_payable": "-8.79",
+  "lines": [
+   {
+    "name": "Zitronensäure 100ml",
+    "quantity": "-5",
+    "net_amount": "-5.00"
+   },
+   {
+    "name": "Gelierzucker Extra 250g",
+    "quantity": "-2",
+    "net_amount": "-2.90"
+   }
+  ],
+  "uncertain_fields": [
+   "allowance_total",
+   "tax_total",
+   "prepaid_total",
+   "lines"
+  ]
+ },
+ "pages": 4,
+ "num_turns": 6,
+ "cost_usd": 0.043771000000000004,
+ "duration_ms": 12633,
+ "wall_ms": 14130,
+ "attempts": 1,
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1750,
+  "cache_creation_input_tokens": 6424,
+  "cache_read_input_tokens": 5670
+ },
+ "key": "0b874c734035b03d",
+ "doc_id": "EN16931_Rechnungskorrektur",
+ "profile": "fax"
+}

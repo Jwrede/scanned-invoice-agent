@@ -1,0 +1,57 @@
+{
+ "model": "haiku",
+ "effort": null,
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "output": {
+  "invoice_number": "RK21012345",
+  "issue_date": "2018-09-16",
+  "type_code": "384",
+  "currency": null,
+  "seller_name": "MUSTERLIEFERANT GMBH",
+  "seller_vat_id": "DE123456789",
+  "buyer_name": "MUSTER-KUNDE GMBH",
+  "order_reference": null,
+  "due_date": null,
+  "iban": null,
+  "line_total": "-7.90",
+  "allowance_total": null,
+  "charge_total": null,
+  "tax_basis_total": "-7.67",
+  "tax_total": null,
+  "grand_total": "-8.79",
+  "prepaid_total": null,
+  "due_payable": "-8.79",
+  "lines": [],
+  "uncertain_fields": [
+   "invoice_number",
+   "issue_date",
+   "seller_name",
+   "seller_vat_id",
+   "buyer_name",
+   "line_total",
+   "tax_basis_total",
+   "tax_total",
+   "grand_total",
+   "due_payable",
+   "currency",
+   "lines"
+  ]
+ },
+ "pages": 2,
+ "num_turns": 4,
+ "cost_usd": 0.0017355499999999998,
+ "duration_ms": 9254,
+ "wall_ms": 10801,
+ "attempts": 1,
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1898,
+  "cache_creation_input_tokens": 3650,
+  "cache_read_input_tokens": 5615
+ },
+ "key": "b81b21070f8bdbeb",
+ "doc_id": "zugferd_2p0_EXTENDED_Rechnungskorrektur",
+ "profile": "fax"
+}

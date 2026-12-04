@@ -1,0 +1,55 @@
+{
+ "model": "haiku",
+ "effort": null,
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "output": {
+  "invoice_number": "47110818",
+  "issue_date": "2018-10-31",
+  "type_code": "389",
+  "currency": "EUR",
+  "seller_name": "Global Supplies Ltd.",
+  "seller_vat_id": "GB123456789",
+  "buyer_name": "Metallbau Leipzig GmbH & Co. KG",
+  "order_reference": null,
+  "due_date": "2018-11-30",
+  "iban": "DE1212344321987600",
+  "line_total": "2000.00",
+  "allowance_total": null,
+  "charge_total": null,
+  "tax_basis_total": "2000.00",
+  "tax_total": "0.00",
+  "grand_total": "2000.00",
+  "prepaid_total": null,
+  "due_payable": "2000.00",
+  "lines": [
+   {
+    "name": "Stahlcoil (Toolbox 0815CO-123/V2A)",
+    "quantity": "10",
+    "net_amount": "1000.00"
+   },
+   {
+    "name": "Stoßfänger (BR-4529-ZFIM-712/A2A)",
+    "quantity": "10",
+    "net_amount": "1000.00"
+   }
+  ],
+  "uncertain_fields": []
+ },
+ "pages": 3,
+ "num_turns": 5,
+ "cost_usd": 0.00302169,
+ "duration_ms": 9105,
+ "wall_ms": 10367,
+ "attempts": 1,
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 2004,
+  "cache_creation_input_tokens": 9813,
+  "cache_read_input_tokens": 5669
+ },
+ "key": "8d4e157438e2e2b4",
+ "doc_id": "EN16931_Innergemeinschaftliche_Lieferungen",
+ "profile": "office"
+}

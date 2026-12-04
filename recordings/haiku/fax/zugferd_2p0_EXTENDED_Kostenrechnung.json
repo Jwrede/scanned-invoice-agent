@@ -1,0 +1,85 @@
+{
+ "model": "haiku",
+ "effort": null,
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "output": {
+  "invoice_number": "KR87654321012",
+  "issue_date": "2018-10-06",
+  "type_code": "380",
+  "currency": null,
+  "seller_name": "MUSTERLIEFERANT GMBH",
+  "seller_vat_id": "DE123456789",
+  "buyer_name": "MUSTER-KUNDE GMBH",
+  "order_reference": null,
+  "due_date": null,
+  "iban": null,
+  "line_total": "410.10",
+  "allowance_total": "6.55",
+  "charge_total": "0.00",
+  "tax_basis_total": "403.55",
+  "tax_total": "76.67",
+  "grand_total": "480.22",
+  "prepaid_total": "0.00",
+  "due_payable": "480.22",
+  "lines": [
+   {
+    "name": "Wirkarbeit HT (WA01)",
+    "quantity": "10000",
+    "net_amount": "52.00"
+   },
+   {
+    "name": "Kundenzähler Lieferadr (OSP) ",
+    "quantity": "10000",
+    "net_amount": "20.50"
+   },
+   {
+    "name": "Ersatzteil 1-0552 D, Meter",
+    "quantity": "10.5",
+    "net_amount": "288.75"
+   },
+   {
+    "name": "Falzenblätter 16x18 cm",
+    "quantity": "3500",
+    "net_amount": "68.25"
+   },
+   {
+    "name": "Kopierpapier A4",
+    "quantity": "210",
+    "net_amount": "2.10"
+   }
+  ],
+  "uncertain_fields": [
+   "invoice_number",
+   "type_code",
+   "seller_vat_id",
+   "line_total",
+   "allowance_total",
+   "charge_total",
+   "tax_basis_total",
+   "tax_total",
+   "grand_total",
+   "due_payable",
+   "lines",
+   "prepaid_total",
+   "currency",
+   "due_date"
+  ]
+ },
+ "pages": 3,
+ "num_turns": 5,
+ "cost_usd": 0.003194400000000001,
+ "duration_ms": 19992,
+ "wall_ms": 21426,
+ "attempts": 1,
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 4239,
+  "cache_creation_input_tokens": 5089,
+  "cache_read_input_tokens": 5670
+ },
+ "key": "30fcca7283851910",
+ "doc_id": "zugferd_2p0_EXTENDED_Kostenrechnung",
+ "profile": "fax"
+}

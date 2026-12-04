@@ -1,0 +1,53 @@
+{
+ "model": "haiku",
+ "effort": null,
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "output": {
+  "invoice_number": "R87654321012345",
+  "issue_date": "2018-08-06",
+  "type_code": "380",
+  "currency": null,
+  "seller_name": "MUSTERLIEFERANT GMBH",
+  "seller_vat_id": "DE173456789",
+  "buyer_name": "MUSTER-KUNDE GMBH",
+  "order_reference": null,
+  "due_date": null,
+  "iban": null,
+  "line_total": "457.20",
+  "allowance_total": null,
+  "charge_total": null,
+  "tax_basis_total": "448.99",
+  "tax_total": null,
+  "grand_total": "518.99",
+  "prepaid_total": null,
+  "due_payable": "518.99",
+  "lines": [],
+  "uncertain_fields": [
+   "invoice_number",
+   "seller_vat_id",
+   "line_total",
+   "tax_basis_total",
+   "grand_total",
+   "due_payable",
+   "currency",
+   "type_code"
+  ]
+ },
+ "pages": 3,
+ "num_turns": 5,
+ "cost_usd": 0.0022566699999999997,
+ "duration_ms": 11249,
+ "wall_ms": 12830,
+ "attempts": 1,
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 2366,
+  "cache_creation_input_tokens": 5083,
+  "cache_read_input_tokens": 5667
+ },
+ "key": "272428fb00133a09",
+ "doc_id": "zugferd_2p0_EXTENDED_Warenrechnung",
+ "profile": "fax"
+}

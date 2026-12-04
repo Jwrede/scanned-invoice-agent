@@ -1,0 +1,50 @@
+{
+ "model": "haiku",
+ "effort": null,
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "output": {
+  "invoice_number": "47110815",
+  "issue_date": "2018-10-31",
+  "type_code": "380",
+  "currency": "GBP",
+  "seller_name": "Rohstoff AG Salzgitter",
+  "seller_vat_id": "DE123456789",
+  "buyer_name": "Metallbau Leipzig GmbH & Co. KG",
+  "order_reference": "ORDER84359",
+  "due_date": "2018-11-20",
+  "iban": "DE1212344321987600",
+  "line_total": "850.00",
+  "allowance_total": "21.25",
+  "charge_total": "30.00",
+  "tax_basis_total": "858.75",
+  "tax_total": "163.16",
+  "grand_total": "1021.91",
+  "prepaid_total": "500.00",
+  "due_payable": "521.91",
+  "lines": [
+   {
+    "name": "Toolbox 0815 CO-123/V2A - Stahlcoil",
+    "quantity": "10",
+    "net_amount": "850.00"
+   }
+  ],
+  "uncertain_fields": []
+ },
+ "pages": 3,
+ "num_turns": 5,
+ "cost_usd": 0.00308163,
+ "duration_ms": 10142,
+ "wall_ms": 11759,
+ "attempts": 1,
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 2121,
+  "cache_creation_input_tokens": 9820,
+  "cache_read_input_tokens": 5673
+ },
+ "key": "2aed7df9cabe386d",
+ "doc_id": "zugferd_2p0_EXTENDED_Fremdwaehrung",
+ "profile": "clean"
+}

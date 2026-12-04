@@ -1,0 +1,77 @@
+{
+ "model": "sonnet",
+ "effort": null,
+ "resolved_models": [
+  "claude-sonnet-5-5"
+ ],
+ "output": {
+  "invoice_number": "KR87654321012",
+  "issue_date": "2018-10-06",
+  "type_code": "380",
+  "currency": "EUR",
+  "seller_name": "MUSTERLIEFERANT GMBH",
+  "seller_vat_id": "DE123456789",
+  "buyer_name": "MUSTER-KUNDE GMBH",
+  "order_reference": null,
+  "due_date": null,
+  "iban": null,
+  "line_total": "410.10",
+  "allowance_total": "-21.55",
+  "charge_total": "15.00",
+  "tax_basis_total": "403.55",
+  "tax_total": "76.67",
+  "grand_total": "480.22",
+  "prepaid_total": "0.00",
+  "due_payable": "480.22",
+  "lines": [
+   {
+    "name": "Wirkarbeit HT",
+    "quantity": "1000",
+    "net_amount": "52.00"
+   },
+   {
+    "name": "Ökosteuer Lieferant",
+    "quantity": "1000",
+    "net_amount": "20.50"
+   },
+   {
+    "name": "Kommissionierer 1250032 D.",
+    "quantity": "27.5",
+    "net_amount": "288.75"
+   },
+   {
+    "name": "FALTENBEUTEL 15x6x28 CM",
+    "quantity": "3500",
+    "net_amount": "36.75"
+   },
+   {
+    "name": "Kopierpapier A4",
+    "quantity": "1210",
+    "net_amount": "12.10"
+   }
+  ],
+  "uncertain_fields": [
+   "currency",
+   "allowance_total",
+   "charge_total",
+   "tax_total",
+   "prepaid_total",
+   "lines"
+  ]
+ },
+ "pages": 3,
+ "num_turns": 5,
+ "cost_usd": 0.0390587,
+ "duration_ms": 12166,
+ "wall_ms": 13814,
+ "attempts": 1,
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1829,
+  "cache_creation_input_tokens": 5049,
+  "cache_read_input_tokens": 5647
+ },
+ "key": "58834bf5afd3ba50",
+ "doc_id": "zugferd_2p0_EXTENDED_Kostenrechnung",
+ "profile": "fax"
+}

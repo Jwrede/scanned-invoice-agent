@@ -1,0 +1,162 @@
+{
+ "suppliers": [
+  {
+   "id": "DE123456789/lieferant",
+   "name": "Lieferant GmbH",
+   "vat_id": "DE123456789",
+   "ibans": [
+    "DE12123456781234567890"
+   ]
+  },
+  {
+   "id": "DE123456789/musterlieferant",
+   "name": "MUSTERLIEFERANT GMBH",
+   "vat_id": "DE123456789",
+   "ibans": []
+  },
+  {
+   "id": "DE123456789/rohstoff salzgitter",
+   "name": "Rohstoff AG Salzgitter",
+   "vat_id": "DE123456789",
+   "ibans": [
+    "DE1212344321987600"
+   ]
+  },
+  {
+   "id": "DE123456789/taxiunternehmen tx",
+   "name": "Taxiunternehmen TX GmbH",
+   "vat_id": "DE123456789",
+   "ibans": []
+  },
+  {
+   "id": "DE123456789/verkehrsbetriebe",
+   "name": "Verkehrsbetriebe GmbH",
+   "vat_id": "DE123456789",
+   "ibans": [
+    "DE12123456789012345678"
+   ]
+  },
+  {
+   "id": "DE136695976/bei spiel",
+   "name": "Bei Spiel GmbH",
+   "vat_id": "DE136695976",
+   "ibans": [
+    "DE88200800000970375700"
+   ]
+  },
+  {
+   "id": "DE136695976/elektron industrieservice",
+   "name": "ELEKTRON Industrieservice GmbH",
+   "vat_id": "DE136695976",
+   "ibans": [
+    "DE91100000000123456789"
+   ]
+  },
+  {
+   "id": "DE136695976/grundbesitz",
+   "name": "Grundbesitz GmbH & Co.",
+   "vat_id": "DE136695976",
+   "ibans": []
+  },
+  {
+   "id": "DE136695976/muster autovermietung",
+   "name": "MUSTER-Autovermietung",
+   "vat_id": "DE136695976",
+   "ibans": []
+  },
+  {
+   "id": "DE136695976/physiotherapeutin",
+   "name": "Physiotherapeutin",
+   "vat_id": "DE136695976",
+   "ibans": [
+    "DE02120300000000202051"
+   ]
+  },
+  {
+   "id": "DE234567891/mvm musterhafter versicherungsverein musterstadt a g",
+   "name": "MVM Musterhafter\nVersicherungsverein Musterstadt a.G.",
+   "vat_id": "DE234567891",
+   "ibans": []
+  },
+  {
+   "id": "FR11999999998/au bon moulin",
+   "name": "Au bon moulin",
+   "vat_id": "FR11999999998",
+   "ibans": [
+    "FR2012421242124212421242124"
+   ]
+  },
+  {
+   "id": "GB123456789/global supplies",
+   "name": "Global Supplies Ltd.",
+   "vat_id": "GB123456789",
+   "ibans": [
+    "DE1212344321987600"
+   ]
+  },
+  {
+   "id": "GB999999999/global supplies",
+   "name": "Global Supplies Ltd.",
+   "vat_id": "GB999999999",
+   "ibans": [
+    "DE1212344321987600"
+   ]
+  },
+  {
+   "id": "novat/musterlieferant",
+   "name": "MUSTERLIEFERANT GMBH",
+   "vat_id": null,
+   "ibans": []
+  }
+ ],
+ "purchase_orders": [
+  {
+   "po_number": "2013-471331",
+   "supplier_id": "DE123456789/lieferant",
+   "gross": "215.07",
+   "currency": "EUR"
+  },
+  {
+   "po_number": "2018-471331",
+   "supplier_id": "DE123456789/lieferant",
+   "gross": "197.65",
+   "currency": "EUR"
+  },
+  {
+   "po_number": "B123456789",
+   "supplier_id": "DE123456789/musterlieferant",
+   "gross": "518.99",
+   "currency": "EUR"
+  },
+  {
+   "po_number": "2018092011804",
+   "supplier_id": "DE123456789/verkehrsbetriebe",
+   "gross": "9.00",
+   "currency": "EUR"
+  },
+  {
+   "po_number": "B123456789",
+   "supplier_id": "DE136695976/muster autovermietung",
+   "gross": "340.96",
+   "currency": "EUR"
+  },
+  {
+   "po_number": "BC543",
+   "supplier_id": "FR11999999998/au bon moulin",
+   "gross": "530.75",
+   "currency": "EUR"
+  },
+  {
+   "po_number": "COMPRA0832",
+   "supplier_id": "FR11999999998/au bon moulin",
+   "gross": "2076.76",
+   "currency": "EUR"
+  },
+  {
+   "po_number": "PO445",
+   "supplier_id": "FR11999999998/au bon moulin",
+   "gross": "671.15",
+   "currency": "EUR"
+  }
+ ]
+}

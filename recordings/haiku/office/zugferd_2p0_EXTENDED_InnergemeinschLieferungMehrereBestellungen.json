@@ -1,0 +1,55 @@
+{
+ "model": "haiku",
+ "effort": null,
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "output": {
+  "invoice_number": "47110818",
+  "issue_date": "2018-10-31",
+  "type_code": null,
+  "currency": "EUR",
+  "seller_name": "Global Supplies Ltd.",
+  "seller_vat_id": "GB999999999",
+  "buyer_name": "Metallbau Leipzig GmbH & Co. KG",
+  "order_reference": null,
+  "due_date": "2018-11-30",
+  "iban": "DE12 1234 4321 9876 00",
+  "line_total": "2000.00",
+  "allowance_total": null,
+  "charge_total": null,
+  "tax_basis_total": "2000.00",
+  "tax_total": "0.00",
+  "grand_total": "2000.00",
+  "prepaid_total": null,
+  "due_payable": "2000.00",
+  "lines": [
+   {
+    "name": "Windschutzscheibe (Art-Nr CO-123/V2A, Toolbox 0815; Bestellung ORDER84359 Zeile 1)",
+    "quantity": "10",
+    "net_amount": "1000.00"
+   },
+   {
+    "name": "Stoßfänger (Art-Nr BR-4529-ZF / IM-712/A2A; Bestellung ORDER84753 Zeile 7)",
+    "quantity": "10",
+    "net_amount": "1000.00"
+   }
+  ],
+  "uncertain_fields": []
+ },
+ "pages": 2,
+ "num_turns": 4,
+ "cost_usd": 0.0024398600000000003,
+ "duration_ms": 9199,
+ "wall_ms": 10719,
+ "attempts": 1,
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 2029,
+  "cache_creation_input_tokens": 6843,
+  "cache_read_input_tokens": 5636
+ },
+ "key": "01aa0cb9cbbaa992",
+ "doc_id": "zugferd_2p0_EXTENDED_InnergemeinschLieferungMehrereBestellungen",
+ "profile": "office"
+}

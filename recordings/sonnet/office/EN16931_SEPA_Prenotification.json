@@ -1,0 +1,55 @@
+{
+ "model": "sonnet",
+ "effort": null,
+ "resolved_models": [
+  "claude-sonnet-5-5"
+ ],
+ "output": {
+  "invoice_number": "471102",
+  "issue_date": "2018-03-05",
+  "type_code": "380",
+  "currency": "EUR",
+  "seller_name": "Lieferant GmbH",
+  "seller_vat_id": "DE123456789",
+  "buyer_name": "Kunden AG Mitte",
+  "order_reference": "2018-471331",
+  "due_date": "2018-03-20",
+  "iban": null,
+  "line_total": "473.00",
+  "allowance_total": "0.00",
+  "charge_total": "0.00",
+  "tax_basis_total": "473.00",
+  "tax_total": "56.87",
+  "grand_total": "529.87",
+  "prepaid_total": "0.00",
+  "due_payable": "529.87",
+  "lines": [
+   {
+    "name": "Trennblätter A4",
+    "quantity": "20",
+    "net_amount": "198.00"
+   },
+   {
+    "name": "Joghurt Banane",
+    "quantity": "50",
+    "net_amount": "275.00"
+   }
+  ],
+  "uncertain_fields": []
+ },
+ "pages": 3,
+ "num_turns": 5,
+ "cost_usd": 0.051246200000000006,
+ "duration_ms": 8433,
+ "wall_ms": 9929,
+ "attempts": 1,
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1178,
+  "cache_creation_input_tokens": 9724,
+  "cache_read_input_tokens": 5622
+ },
+ "key": "237a4a2756f286df",
+ "doc_id": "EN16931_SEPA_Prenotification",
+ "profile": "office"
+}

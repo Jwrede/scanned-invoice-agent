@@ -1,0 +1,60 @@
+{
+ "model": "haiku",
+ "effort": null,
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "output": {
+  "invoice_number": "RE-20201121/508",
+  "issue_date": "2020-11-21",
+  "type_code": null,
+  "currency": "EUR",
+  "seller_name": "Bei Spiel GmbH",
+  "seller_vat_id": "DE136695976",
+  "buyer_name": "Theodor Est",
+  "order_reference": "AB321",
+  "due_date": "2020-12-12",
+  "iban": "DE88200800000970375700",
+  "line_total": "496.00",
+  "allowance_total": null,
+  "charge_total": null,
+  "tax_basis_total": "496.00",
+  "tax_total": "75.04",
+  "grand_total": "571.04",
+  "prepaid_total": null,
+  "due_payable": "571.04",
+  "lines": [
+   {
+    "name": "Design (hours): Of a sample invoice",
+    "quantity": "1.00",
+    "net_amount": "160.00"
+   },
+   {
+    "name": "Ballons: various colors, ~2000ml",
+    "quantity": "400.00",
+    "net_amount": "316.00"
+   },
+   {
+    "name": "Hot air „heiße Luft“ (litres):",
+    "quantity": "800.00",
+    "net_amount": "20.00"
+   }
+  ],
+  "uncertain_fields": []
+ },
+ "pages": 1,
+ "num_turns": 3,
+ "cost_usd": 0.0014490999999999998,
+ "duration_ms": 6225,
+ "wall_ms": 7712,
+ "attempts": 1,
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1290,
+  "cache_creation_input_tokens": 3741,
+  "cache_read_input_tokens": 5550
+ },
+ "key": "f455d2413a44da7d",
+ "doc_id": "MustangGnuaccountingBeispielRE-20201121_508",
+ "profile": "clean"
+}

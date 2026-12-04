@@ -1,0 +1,75 @@
+{
+ "model": "haiku",
+ "effort": null,
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "output": {
+  "invoice_number": "R87654321012345",
+  "issue_date": "2018-08-06",
+  "type_code": "380",
+  "currency": "EUR",
+  "seller_name": "MUSTERLIEFERANT GMBH",
+  "seller_vat_id": "DE123456789",
+  "buyer_name": "MUSTER-KUNDE GMBH",
+  "order_reference": "B123456789",
+  "due_date": null,
+  "iban": null,
+  "line_total": "457.20",
+  "allowance_total": "-11.21",
+  "charge_total": "3.00",
+  "tax_basis_total": "448.99",
+  "tax_total": "70.00",
+  "grand_total": "518.99",
+  "prepaid_total": "0.00",
+  "due_payable": "518.99",
+  "lines": [
+   {
+    "name": "Zitronensäure 100ml (ZS997)",
+    "quantity": "100",
+    "net_amount": "100.00"
+   },
+   {
+    "name": "Gelierzucker Extra 250g (GZ250)",
+    "quantity": "50",
+    "net_amount": "72.50"
+   },
+   {
+    "name": "Gelierzucker Extra 250g (GZ250), ohne Berechnung",
+    "quantity": "10",
+    "net_amount": "0.00"
+   },
+   {
+    "name": "Bierbrau Pils 20/0500 (2031)",
+    "quantity": "15",
+    "net_amount": "180.00"
+   },
+   {
+    "name": "Leergutpfand 20 x 0,51 (1805)",
+    "quantity": "15",
+    "net_amount": "46.50"
+   },
+   {
+    "name": "Mischpalette Joghurt Karton 3 x 20 (MP107)",
+    "quantity": "2",
+    "net_amount": "58.20"
+   }
+  ],
+  "uncertain_fields": []
+ },
+ "pages": 3,
+ "num_turns": 5,
+ "cost_usd": 0.00317617,
+ "duration_ms": 10020,
+ "wall_ms": 11536,
+ "attempts": 1,
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 2315,
+  "cache_creation_input_tokens": 9808,
+  "cache_read_input_tokens": 5667
+ },
+ "key": "7da2525108243d3a",
+ "doc_id": "zugferd_2p0_EXTENDED_Warenrechnung",
+ "profile": "clean"
+}

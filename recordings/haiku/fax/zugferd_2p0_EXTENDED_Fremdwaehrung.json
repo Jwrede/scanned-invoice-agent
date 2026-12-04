@@ -1,0 +1,69 @@
+{
+ "model": "haiku",
+ "effort": null,
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "output": {
+  "invoice_number": "47110815",
+  "issue_date": "2018-10-31",
+  "type_code": "380",
+  "currency": "EUR",
+  "seller_name": "Rohstoff AG Salzgitter",
+  "seller_vat_id": "DE123456789",
+  "buyer_name": "Metallbau Leipzig GmbH & Co. KG",
+  "order_reference": "ORDER4494",
+  "due_date": "2018-11-14",
+  "iban": null,
+  "line_total": "850.00",
+  "allowance_total": "21.25",
+  "charge_total": "30.00",
+  "tax_basis_total": "858.75",
+  "tax_total": "163.16",
+  "grand_total": "1021.91",
+  "prepaid_total": "500.00",
+  "due_payable": "521.91",
+  "lines": [
+   {
+    "name": "CC-1-17-V2A (Pos. 1, partially legible)",
+    "quantity": "10",
+    "net_amount": "850.00"
+   }
+  ],
+  "uncertain_fields": [
+   "invoice_number",
+   "issue_date",
+   "currency",
+   "seller_vat_id",
+   "order_reference",
+   "due_date",
+   "iban",
+   "line_total",
+   "allowance_total",
+   "charge_total",
+   "tax_basis_total",
+   "tax_total",
+   "grand_total",
+   "prepaid_total",
+   "due_payable",
+   "lines",
+   "seller_name",
+   "buyer_name"
+  ]
+ },
+ "pages": 3,
+ "num_turns": 5,
+ "cost_usd": 0.00299213,
+ "duration_ms": 16848,
+ "wall_ms": 18335,
+ "attempts": 1,
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 3832,
+  "cache_creation_input_tokens": 5095,
+  "cache_read_input_tokens": 5673
+ },
+ "key": "23c32af29fe50831",
+ "doc_id": "zugferd_2p0_EXTENDED_Fremdwaehrung",
+ "profile": "fax"
+}

@@ -1,0 +1,743 @@
+{
+ "invoices": 35,
+ "profiles": {
+  "clean": {
+   "reads": {
+    "haiku": {
+     "resolved_models": [
+      "claude-haiku-5-5"
+     ],
+     "fields_ok": 547,
+     "fields_checked": 567,
+     "field_accuracy": 0.9647,
+     "per_field": {
+      "invoice_number": {
+       "ok": 35,
+       "n": 35
+      },
+      "issue_date": {
+       "ok": 35,
+       "n": 35
+      },
+      "type_code": {
+       "ok": 31,
+       "n": 35
+      },
+      "currency": {
+       "ok": 35,
+       "n": 35
+      },
+      "seller_name": {
+       "ok": 35,
+       "n": 35
+      },
+      "seller_vat_id": {
+       "ok": 34,
+       "n": 34
+      },
+      "buyer_name": {
+       "ok": 35,
+       "n": 35
+      },
+      "order_reference": {
+       "ok": 14,
+       "n": 14
+      },
+      "due_date": {
+       "ok": 14,
+       "n": 14
+      },
+      "iban": {
+       "ok": 12,
+       "n": 12
+      },
+      "line_total": {
+       "ok": 34,
+       "n": 35
+      },
+      "allowance_total": {
+       "ok": 20,
+       "n": 25
+      },
+      "charge_total": {
+       "ok": 25,
+       "n": 25
+      },
+      "tax_basis_total": {
+       "ok": 34,
+       "n": 35
+      },
+      "tax_total": {
+       "ok": 34,
+       "n": 35
+      },
+      "grand_total": {
+       "ok": 34,
+       "n": 35
+      },
+      "prepaid_total": {
+       "ok": 22,
+       "n": 27
+      },
+      "due_payable": {
+       "ok": 34,
+       "n": 35
+      },
+      "lines": {
+       "ok": 30,
+       "n": 31
+      }
+     },
+     "invoices_critical_ok": 30,
+     "wrong_critical_fields": {
+      "due_payable": 1,
+      "grand_total": 1,
+      "tax_basis_total": 1,
+      "tax_total": 1,
+      "type_code": 4
+     },
+     "critical_errors_flagged_unsure": 0,
+     "invoices_flagged_unsure": 0,
+     "cost_usd_total": 0.0866,
+     "duration_ms_median": 7302,
+     "duration_ms_p90": 10020
+    },
+    "sonnet": {
+     "resolved_models": [
+      "claude-sonnet-5-5"
+     ],
+     "fields_ok": 545,
+     "fields_checked": 567,
+     "field_accuracy": 0.9612,
+     "per_field": {
+      "invoice_number": {
+       "ok": 35,
+       "n": 35
+      },
+      "issue_date": {
+       "ok": 35,
+       "n": 35
+      },
+      "type_code": {
+       "ok": 35,
+       "n": 35
+      },
+      "currency": {
+       "ok": 35,
+       "n": 35
+      },
+      "seller_name": {
+       "ok": 35,
+       "n": 35
+      },
+      "seller_vat_id": {
+       "ok": 34,
+       "n": 34
+      },
+      "buyer_name": {
+       "ok": 35,
+       "n": 35
+      },
+      "order_reference": {
+       "ok": 14,
+       "n": 14
+      },
+      "due_date": {
+       "ok": 14,
+       "n": 14
+      },
+      "iban": {
+       "ok": 12,
+       "n": 12
+      },
+      "line_total": {
+       "ok": 34,
+       "n": 35
+      },
+      "allowance_total": {
+       "ok": 18,
+       "n": 25
+      },
+      "charge_total": {
+       "ok": 25,
+       "n": 25
+      },
+      "tax_basis_total": {
+       "ok": 34,
+       "n": 35
+      },
+      "tax_total": {
+       "ok": 34,
+       "n": 35
+      },
+      "grand_total": {
+       "ok": 34,
+       "n": 35
+      },
+      "prepaid_total": {
+       "ok": 21,
+       "n": 27
+      },
+      "due_payable": {
+       "ok": 34,
+       "n": 35
+      },
+      "lines": {
+       "ok": 27,
+       "n": 31
+      }
+     },
+     "invoices_critical_ok": 34,
+     "wrong_critical_fields": {
+      "due_payable": 1,
+      "grand_total": 1,
+      "tax_basis_total": 1,
+      "tax_total": 1
+     },
+     "critical_errors_flagged_unsure": 0,
+     "invoices_flagged_unsure": 0,
+     "cost_usd_total": 1.5166,
+     "duration_ms_median": 7168,
+     "duration_ms_p90": 10136
+    }
+   },
+   "variants": {
+    "haiku": {
+     "auto_posted": 12,
+     "silent_errors": 0,
+     "critical_errors": 5,
+     "errors_held": 5,
+     "correct_held": 18,
+     "cost_usd_per_invoice": 0.00247
+    },
+    "haiku + unsure": {
+     "auto_posted": 12,
+     "silent_errors": 0,
+     "critical_errors": 5,
+     "errors_held": 5,
+     "correct_held": 18,
+     "cost_usd_per_invoice": 0.00247
+    },
+    "sonnet": {
+     "auto_posted": 12,
+     "silent_errors": 0,
+     "critical_errors": 1,
+     "errors_held": 1,
+     "correct_held": 22,
+     "cost_usd_per_invoice": 0.04333
+    },
+    "sonnet + unsure": {
+     "auto_posted": 12,
+     "silent_errors": 0,
+     "critical_errors": 1,
+     "errors_held": 1,
+     "correct_held": 22,
+     "cost_usd_per_invoice": 0.04333
+    },
+    "sonnet + haiku agree": {
+     "auto_posted": 12,
+     "silent_errors": 0,
+     "critical_errors": 1,
+     "errors_held": 1,
+     "correct_held": 22,
+     "cost_usd_per_invoice": 0.04581
+    }
+   },
+   "xml_auto_posted": 21
+  },
+  "office": {
+   "reads": {
+    "haiku": {
+     "resolved_models": [
+      "claude-haiku-5-5"
+     ],
+     "fields_ok": 547,
+     "fields_checked": 567,
+     "field_accuracy": 0.9647,
+     "per_field": {
+      "invoice_number": {
+       "ok": 35,
+       "n": 35
+      },
+      "issue_date": {
+       "ok": 35,
+       "n": 35
+      },
+      "type_code": {
+       "ok": 28,
+       "n": 35
+      },
+      "currency": {
+       "ok": 35,
+       "n": 35
+      },
+      "seller_name": {
+       "ok": 35,
+       "n": 35
+      },
+      "seller_vat_id": {
+       "ok": 34,
+       "n": 34
+      },
+      "buyer_name": {
+       "ok": 35,
+       "n": 35
+      },
+      "order_reference": {
+       "ok": 14,
+       "n": 14
+      },
+      "due_date": {
+       "ok": 14,
+       "n": 14
+      },
+      "iban": {
+       "ok": 12,
+       "n": 12
+      },
+      "line_total": {
+       "ok": 34,
+       "n": 35
+      },
+      "allowance_total": {
+       "ok": 21,
+       "n": 25
+      },
+      "charge_total": {
+       "ok": 25,
+       "n": 25
+      },
+      "tax_basis_total": {
+       "ok": 34,
+       "n": 35
+      },
+      "tax_total": {
+       "ok": 34,
+       "n": 35
+      },
+      "grand_total": {
+       "ok": 34,
+       "n": 35
+      },
+      "prepaid_total": {
+       "ok": 24,
+       "n": 27
+      },
+      "due_payable": {
+       "ok": 34,
+       "n": 35
+      },
+      "lines": {
+       "ok": 30,
+       "n": 31
+      }
+     },
+     "invoices_critical_ok": 27,
+     "wrong_critical_fields": {
+      "due_payable": 1,
+      "grand_total": 1,
+      "tax_basis_total": 1,
+      "tax_total": 1,
+      "type_code": 7
+     },
+     "critical_errors_flagged_unsure": 0,
+     "invoices_flagged_unsure": 6,
+     "cost_usd_total": 0.089,
+     "duration_ms_median": 8292,
+     "duration_ms_p90": 10750
+    },
+    "sonnet": {
+     "resolved_models": [
+      "claude-sonnet-5-5"
+     ],
+     "fields_ok": 546,
+     "fields_checked": 567,
+     "field_accuracy": 0.963,
+     "per_field": {
+      "invoice_number": {
+       "ok": 35,
+       "n": 35
+      },
+      "issue_date": {
+       "ok": 35,
+       "n": 35
+      },
+      "type_code": {
+       "ok": 35,
+       "n": 35
+      },
+      "currency": {
+       "ok": 35,
+       "n": 35
+      },
+      "seller_name": {
+       "ok": 35,
+       "n": 35
+      },
+      "seller_vat_id": {
+       "ok": 34,
+       "n": 34
+      },
+      "buyer_name": {
+       "ok": 35,
+       "n": 35
+      },
+      "order_reference": {
+       "ok": 14,
+       "n": 14
+      },
+      "due_date": {
+       "ok": 14,
+       "n": 14
+      },
+      "iban": {
+       "ok": 12,
+       "n": 12
+      },
+      "line_total": {
+       "ok": 34,
+       "n": 35
+      },
+      "allowance_total": {
+       "ok": 18,
+       "n": 25
+      },
+      "charge_total": {
+       "ok": 25,
+       "n": 25
+      },
+      "tax_basis_total": {
+       "ok": 34,
+       "n": 35
+      },
+      "tax_total": {
+       "ok": 34,
+       "n": 35
+      },
+      "grand_total": {
+       "ok": 34,
+       "n": 35
+      },
+      "prepaid_total": {
+       "ok": 21,
+       "n": 27
+      },
+      "due_payable": {
+       "ok": 34,
+       "n": 35
+      },
+      "lines": {
+       "ok": 28,
+       "n": 31
+      }
+     },
+     "invoices_critical_ok": 34,
+     "wrong_critical_fields": {
+      "due_payable": 1,
+      "grand_total": 1,
+      "tax_basis_total": 1,
+      "tax_total": 1
+     },
+     "critical_errors_flagged_unsure": 0,
+     "invoices_flagged_unsure": 1,
+     "cost_usd_total": 1.535,
+     "duration_ms_median": 7532,
+     "duration_ms_p90": 11072
+    }
+   },
+   "variants": {
+    "haiku": {
+     "auto_posted": 12,
+     "silent_errors": 0,
+     "critical_errors": 8,
+     "errors_held": 8,
+     "correct_held": 15,
+     "cost_usd_per_invoice": 0.00254
+    },
+    "haiku + unsure": {
+     "auto_posted": 11,
+     "silent_errors": 0,
+     "critical_errors": 8,
+     "errors_held": 8,
+     "correct_held": 16,
+     "cost_usd_per_invoice": 0.00254
+    },
+    "sonnet": {
+     "auto_posted": 12,
+     "silent_errors": 0,
+     "critical_errors": 1,
+     "errors_held": 1,
+     "correct_held": 22,
+     "cost_usd_per_invoice": 0.04386
+    },
+    "sonnet + unsure": {
+     "auto_posted": 12,
+     "silent_errors": 0,
+     "critical_errors": 1,
+     "errors_held": 1,
+     "correct_held": 22,
+     "cost_usd_per_invoice": 0.04386
+    },
+    "sonnet + haiku agree": {
+     "auto_posted": 11,
+     "silent_errors": 0,
+     "critical_errors": 1,
+     "errors_held": 1,
+     "correct_held": 23,
+     "cost_usd_per_invoice": 0.0464
+    }
+   },
+   "xml_auto_posted": 21
+  },
+  "fax": {
+   "reads": {
+    "haiku": {
+     "resolved_models": [
+      "claude-haiku-5-5"
+     ],
+     "fields_ok": 520,
+     "fields_checked": 567,
+     "field_accuracy": 0.9171,
+     "per_field": {
+      "invoice_number": {
+       "ok": 35,
+       "n": 35
+      },
+      "issue_date": {
+       "ok": 34,
+       "n": 35
+      },
+      "type_code": {
+       "ok": 34,
+       "n": 35
+      },
+      "currency": {
+       "ok": 31,
+       "n": 35
+      },
+      "seller_name": {
+       "ok": 33,
+       "n": 35
+      },
+      "seller_vat_id": {
+       "ok": 29,
+       "n": 34
+      },
+      "buyer_name": {
+       "ok": 35,
+       "n": 35
+      },
+      "order_reference": {
+       "ok": 10,
+       "n": 14
+      },
+      "due_date": {
+       "ok": 11,
+       "n": 14
+      },
+      "iban": {
+       "ok": 6,
+       "n": 12
+      },
+      "line_total": {
+       "ok": 34,
+       "n": 35
+      },
+      "allowance_total": {
+       "ok": 20,
+       "n": 25
+      },
+      "charge_total": {
+       "ok": 23,
+       "n": 25
+      },
+      "tax_basis_total": {
+       "ok": 34,
+       "n": 35
+      },
+      "tax_total": {
+       "ok": 32,
+       "n": 35
+      },
+      "grand_total": {
+       "ok": 33,
+       "n": 35
+      },
+      "prepaid_total": {
+       "ok": 25,
+       "n": 27
+      },
+      "due_payable": {
+       "ok": 34,
+       "n": 35
+      },
+      "lines": {
+       "ok": 27,
+       "n": 31
+      }
+     },
+     "invoices_critical_ok": 22,
+     "wrong_critical_fields": {
+      "currency": 4,
+      "due_payable": 1,
+      "grand_total": 2,
+      "iban": 6,
+      "issue_date": 1,
+      "seller_vat_id": 5,
+      "tax_basis_total": 1,
+      "tax_total": 3,
+      "type_code": 1
+     },
+     "critical_errors_flagged_unsure": 9,
+     "invoices_flagged_unsure": 29,
+     "cost_usd_total": 0.0694,
+     "duration_ms_median": 9275,
+     "duration_ms_p90": 12524
+    },
+    "sonnet": {
+     "resolved_models": [
+      "claude-sonnet-5-5"
+     ],
+     "fields_ok": 537,
+     "fields_checked": 567,
+     "field_accuracy": 0.9471,
+     "per_field": {
+      "invoice_number": {
+       "ok": 35,
+       "n": 35
+      },
+      "issue_date": {
+       "ok": 35,
+       "n": 35
+      },
+      "type_code": {
+       "ok": 35,
+       "n": 35
+      },
+      "currency": {
+       "ok": 35,
+       "n": 35
+      },
+      "seller_name": {
+       "ok": 35,
+       "n": 35
+      },
+      "seller_vat_id": {
+       "ok": 32,
+       "n": 34
+      },
+      "buyer_name": {
+       "ok": 35,
+       "n": 35
+      },
+      "order_reference": {
+       "ok": 9,
+       "n": 14
+      },
+      "due_date": {
+       "ok": 13,
+       "n": 14
+      },
+      "iban": {
+       "ok": 10,
+       "n": 12
+      },
+      "line_total": {
+       "ok": 34,
+       "n": 35
+      },
+      "allowance_total": {
+       "ok": 20,
+       "n": 25
+      },
+      "charge_total": {
+       "ok": 24,
+       "n": 25
+      },
+      "tax_basis_total": {
+       "ok": 34,
+       "n": 35
+      },
+      "tax_total": {
+       "ok": 32,
+       "n": 35
+      },
+      "grand_total": {
+       "ok": 34,
+       "n": 35
+      },
+      "prepaid_total": {
+       "ok": 23,
+       "n": 27
+      },
+      "due_payable": {
+       "ok": 34,
+       "n": 35
+      },
+      "lines": {
+       "ok": 28,
+       "n": 31
+      }
+     },
+     "invoices_critical_ok": 30,
+     "wrong_critical_fields": {
+      "due_payable": 1,
+      "grand_total": 1,
+      "iban": 2,
+      "seller_vat_id": 2,
+      "tax_basis_total": 1,
+      "tax_total": 3
+     },
+     "critical_errors_flagged_unsure": 3,
+     "invoices_flagged_unsure": 23,
+     "cost_usd_total": 1.0348,
+     "duration_ms_median": 8269,
+     "duration_ms_p90": 12106
+    }
+   },
+   "variants": {
+    "haiku": {
+     "auto_posted": 10,
+     "silent_errors": 1,
+     "critical_errors": 13,
+     "errors_held": 12,
+     "correct_held": 13,
+     "cost_usd_per_invoice": 0.00198
+    },
+    "haiku + unsure": {
+     "auto_posted": 4,
+     "silent_errors": 0,
+     "critical_errors": 13,
+     "errors_held": 13,
+     "correct_held": 18,
+     "cost_usd_per_invoice": 0.00198
+    },
+    "sonnet": {
+     "auto_posted": 12,
+     "silent_errors": 0,
+     "critical_errors": 5,
+     "errors_held": 5,
+     "correct_held": 18,
+     "cost_usd_per_invoice": 0.02957
+    },
+    "sonnet + unsure": {
+     "auto_posted": 8,
+     "silent_errors": 0,
+     "critical_errors": 5,
+     "errors_held": 5,
+     "correct_held": 22,
+     "cost_usd_per_invoice": 0.02957
+    },
+    "sonnet + haiku agree": {
+     "auto_posted": 9,
+     "silent_errors": 0,
+     "critical_errors": 5,
+     "errors_held": 5,
+     "correct_held": 21,
+     "cost_usd_per_invoice": 0.03155
+    }
+   },
+   "xml_auto_posted": 21
+  }
+ }
+}

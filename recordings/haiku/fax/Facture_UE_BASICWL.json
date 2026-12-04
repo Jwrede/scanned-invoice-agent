@@ -1,0 +1,62 @@
+{
+ "model": "haiku",
+ "effort": null,
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "output": {
+  "invoice_number": "FA-2017-0008",
+  "issue_date": "2017-03-11",
+  "type_code": "380",
+  "currency": "EUR",
+  "seller_name": "Au bon moulin SARL",
+  "seller_vat_id": "FR11999999998",
+  "buyer_name": "Me gusta olive",
+  "order_reference": "COMPRA0832",
+  "due_date": "2017-03-12",
+  "iban": "FR2012421242124212421242124",
+  "line_total": "2076.76",
+  "allowance_total": null,
+  "charge_total": null,
+  "tax_basis_total": "2076.76",
+  "tax_total": "0.00",
+  "grand_total": "2076.76",
+  "prepaid_total": "623.00",
+  "due_payable": "1453.76",
+  "lines": [
+   {
+    "name": "Nougat de l'Abbaye 250g",
+    "quantity": "8",
+    "net_amount": "32.76"
+   },
+   {
+    "name": "Biscuits aux raisins 300g",
+    "quantity": "20",
+    "net_amount": "64.00"
+   },
+   {
+    "name": "Huile d'olive à l'ancienne",
+    "quantity": "100",
+    "net_amount": "1980.00"
+   }
+  ],
+  "uncertain_fields": [
+   "seller_vat_id"
+  ]
+ },
+ "pages": 1,
+ "num_turns": 3,
+ "cost_usd": 0.0014715000000000002,
+ "duration_ms": 9275,
+ "wall_ms": 10678,
+ "attempts": 1,
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1973,
+  "cache_creation_input_tokens": 2146,
+  "cache_read_input_tokens": 5540
+ },
+ "key": "05ae1f593862d5bf",
+ "doc_id": "Facture_UE_BASICWL",
+ "profile": "fax"
+}

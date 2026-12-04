@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "scanned-invoice-agent"
+version = "0.1.0"
+description = "Scanned paper invoices: vision LLM extraction of EN 16931 fields, deterministic checks, approval gate with a second reading, measured against the XML of the public ZUGFeRD sample invoices."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = ["pypdf>=5", "lxml>=5", "pillow>=10"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+scanned-invoice = "scanned_invoice.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

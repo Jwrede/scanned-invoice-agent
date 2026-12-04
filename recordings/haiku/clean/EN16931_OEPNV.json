@@ -1,0 +1,50 @@
+{
+ "model": "haiku",
+ "effort": null,
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "output": {
+  "invoice_number": "E2018092011804",
+  "issue_date": "2018-09-20",
+  "type_code": "380",
+  "currency": "EUR",
+  "seller_name": "Verkehrsbetriebe GmbH",
+  "seller_vat_id": "DE123456789",
+  "buyer_name": "Liselotte Müllermann",
+  "order_reference": "2018092011804",
+  "due_date": "2018-10-03",
+  "iban": "DE12 1234 5678 9012 3456 78",
+  "line_total": "8.41",
+  "allowance_total": null,
+  "charge_total": null,
+  "tax_basis_total": "8.41",
+  "tax_total": "0.59",
+  "grand_total": "9.00",
+  "prepaid_total": null,
+  "due_payable": "9.00",
+  "lines": [
+   {
+    "name": "4-Fahrten-Karte Berlin AB",
+    "quantity": "1",
+    "net_amount": "8.41"
+   }
+  ],
+  "uncertain_fields": []
+ },
+ "pages": 2,
+ "num_turns": 4,
+ "cost_usd": 0.0020234300000000005,
+ "duration_ms": 5965,
+ "wall_ms": 7246,
+ "attempts": 1,
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1240,
+  "cache_creation_input_tokens": 6736,
+  "cache_read_input_tokens": 5583
+ },
+ "key": "6f357917dc9437d1",
+ "doc_id": "EN16931_OEPNV",
+ "profile": "clean"
+}

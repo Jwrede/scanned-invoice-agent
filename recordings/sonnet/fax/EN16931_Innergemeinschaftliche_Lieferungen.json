@@ -1,0 +1,57 @@
+{
+ "model": "sonnet",
+ "effort": null,
+ "resolved_models": [
+  "claude-sonnet-5-5"
+ ],
+ "output": {
+  "invoice_number": "47110818",
+  "issue_date": "2018-10-31",
+  "type_code": "389",
+  "currency": "EUR",
+  "seller_name": "Global Supplies Ltd.",
+  "seller_vat_id": "GB123456789",
+  "buyer_name": "Metallbau Leipzig GmbH & Co. KG",
+  "order_reference": null,
+  "due_date": "2018-11-30",
+  "iban": "DE12123443219876 00",
+  "line_total": "2000.00",
+  "allowance_total": null,
+  "charge_total": null,
+  "tax_basis_total": "2000.00",
+  "tax_total": "0.00",
+  "grand_total": "2000.00",
+  "prepaid_total": null,
+  "due_payable": "2000.00",
+  "lines": [
+   {
+    "name": "Stahlcoil",
+    "quantity": "10",
+    "net_amount": "1000.00"
+   },
+   {
+    "name": "Stoßfänger",
+    "quantity": "10",
+    "net_amount": "1000.00"
+   }
+  ],
+  "uncertain_fields": [
+   "iban"
+  ]
+ },
+ "pages": 3,
+ "num_turns": 5,
+ "cost_usd": 0.0315084,
+ "duration_ms": 7322,
+ "wall_ms": 8754,
+ "attempts": 1,
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1078,
+  "cache_creation_input_tokens": 5039,
+  "cache_read_input_tokens": 5644
+ },
+ "key": "f3c3f24886f7ee4c",
+ "doc_id": "EN16931_Innergemeinschaftliche_Lieferungen",
+ "profile": "fax"
+}

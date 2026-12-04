@@ -1,0 +1,50 @@
+{
+ "model": "sonnet",
+ "effort": null,
+ "resolved_models": [
+  "claude-sonnet-5-5"
+ ],
+ "output": {
+  "invoice_number": "00.123.456.7-2018-1",
+  "issue_date": "2018-04-18",
+  "type_code": "575",
+  "currency": "EUR",
+  "seller_name": "MVM Musterhafter Versicherungsverein Musterstadt a.G.",
+  "seller_vat_id": "DE234567891",
+  "buyer_name": "Max Mustermann",
+  "order_reference": null,
+  "due_date": "2018-05-21",
+  "iban": "DE75123456780000001234",
+  "line_total": "1163.40",
+  "allowance_total": "0.00",
+  "charge_total": "0.00",
+  "tax_basis_total": "1163.40",
+  "tax_total": "0.00",
+  "grand_total": "1163.40",
+  "prepaid_total": "0.00",
+  "due_payable": "1163.40",
+  "lines": [
+   {
+    "name": "Verbundene Wohngebäudeversicherung",
+    "quantity": "1",
+    "net_amount": "1163.40"
+   }
+  ],
+  "uncertain_fields": []
+ },
+ "pages": 3,
+ "num_turns": 5,
+ "cost_usd": 0.0506987,
+ "duration_ms": 9843,
+ "wall_ms": 11221,
+ "attempts": 1,
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1103,
+  "cache_creation_input_tokens": 9774,
+  "cache_read_input_tokens": 5647
+ },
+ "key": "023d01f25a45478f",
+ "doc_id": "EN16931_Sachversicherung_berechneter_Steuersatz",
+ "profile": "clean"
+}

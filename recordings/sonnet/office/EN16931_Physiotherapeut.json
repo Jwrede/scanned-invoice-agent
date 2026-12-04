@@ -1,0 +1,55 @@
+{
+ "model": "sonnet",
+ "effort": null,
+ "resolved_models": [
+  "claude-sonnet-5-5"
+ ],
+ "output": {
+  "invoice_number": "R18-31",
+  "issue_date": "2018-10-03",
+  "type_code": "380",
+  "currency": "EUR",
+  "seller_name": "Physiotherapeutin",
+  "seller_vat_id": "DE136695976",
+  "buyer_name": "Liselotte Müller",
+  "order_reference": null,
+  "due_date": "2018-11-21",
+  "iban": "DE02120300000000202051",
+  "line_total": "380.00",
+  "allowance_total": null,
+  "charge_total": null,
+  "tax_basis_total": "380.00",
+  "tax_total": "0.00",
+  "grand_total": "380.00",
+  "prepaid_total": null,
+  "due_payable": "380.00",
+  "lines": [
+   {
+    "name": "Physiotherapie",
+    "quantity": "10",
+    "net_amount": "260.00"
+   },
+   {
+    "name": "Hausbesuch",
+    "quantity": "10",
+    "net_amount": "120.00"
+   }
+  ],
+  "uncertain_fields": []
+ },
+ "pages": 2,
+ "num_turns": 4,
+ "cost_usd": 0.0358367,
+ "duration_ms": 5791,
+ "wall_ms": 6963,
+ "attempts": 1,
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 846,
+  "cache_creation_input_tokens": 6703,
+  "cache_read_input_tokens": 5567
+ },
+ "key": "8216215b38be0735",
+ "doc_id": "EN16931_Physiotherapeut",
+ "profile": "office"
+}

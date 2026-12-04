@@ -1,0 +1,59 @@
+{
+ "model": "sonnet",
+ "effort": null,
+ "resolved_models": [
+  "claude-sonnet-5-5"
+ ],
+ "output": {
+  "invoice_number": "00.123.456.7-2018-1",
+  "issue_date": "2018-03-11",
+  "type_code": "575",
+  "currency": "EUR",
+  "seller_name": "MVM Musterhafter Versicherungsverein Musterstadt a.G.",
+  "seller_vat_id": "DE234567891",
+  "buyer_name": "Max Mustermann",
+  "order_reference": null,
+  "due_date": null,
+  "iban": "DE75123456780000001234",
+  "line_total": "220.00",
+  "allowance_total": "0.00",
+  "charge_total": "0.00",
+  "tax_basis_total": "220.00",
+  "tax_total": "0.00",
+  "grand_total": "220.00",
+  "prepaid_total": "220.00",
+  "due_payable": "440.00",
+  "lines": [
+   {
+    "name": "Kfz-Haftpflicht SF25 (30 %) Typkl. 18 Regio R9",
+    "quantity": "1",
+    "net_amount": "80.00"
+   },
+   {
+    "name": "Vollkasko SF25 (30 %) Typkl. 21 Regio R4",
+    "quantity": "1",
+    "net_amount": "140.00"
+   }
+  ],
+  "uncertain_fields": [
+   "iban",
+   "lines",
+   "prepaid_total"
+  ]
+ },
+ "pages": 3,
+ "num_turns": 5,
+ "cost_usd": 0.0380387,
+ "duration_ms": 12147,
+ "wall_ms": 13596,
+ "attempts": 1,
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1727,
+  "cache_creation_input_tokens": 5049,
+  "cache_read_input_tokens": 5647
+ },
+ "key": "d167f49336559b8b",
+ "doc_id": "EN16931_Kraftfahrversicherung_Bruttopreise",
+ "profile": "fax"
+}

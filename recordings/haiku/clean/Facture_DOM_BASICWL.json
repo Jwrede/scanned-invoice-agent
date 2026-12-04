@@ -1,0 +1,60 @@
+{
+ "model": "haiku",
+ "effort": null,
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "output": {
+  "invoice_number": "FA-2017-0009",
+  "issue_date": "2017-11-05",
+  "type_code": "380",
+  "currency": "EUR",
+  "seller_name": "Au bon moulin SARL",
+  "seller_vat_id": "FR11999999998",
+  "buyer_name": "Hôtel Saint Denis",
+  "order_reference": "BC543",
+  "due_date": "2017-12-05",
+  "iban": "FR2012421242124212421242124",
+  "line_total": "530.75",
+  "allowance_total": null,
+  "charge_total": null,
+  "tax_basis_total": "530.75",
+  "tax_total": "0.00",
+  "grand_total": "530.75",
+  "prepaid_total": "147.00",
+  "due_payable": "383.75",
+  "lines": [
+   {
+    "name": "Nougat de l'Abbaye 250g",
+    "quantity": "50",
+    "net_amount": "204.75"
+   },
+   {
+    "name": "Biscuits aux raisins 300g",
+    "quantity": "40",
+    "net_amount": "128.00"
+   },
+   {
+    "name": "Huile d'olive à l'ancienne",
+    "quantity": "10",
+    "net_amount": "198.00"
+   }
+  ],
+  "uncertain_fields": []
+ },
+ "pages": 1,
+ "num_turns": 3,
+ "cost_usd": 0.0015482100000000002,
+ "duration_ms": 7302,
+ "wall_ms": 8687,
+ "attempts": 1,
+ "usage": {
+  "input_tokens": 4,
+  "output_tokens": 1494,
+  "cache_creation_input_tokens": 3727,
+  "cache_read_input_tokens": 5541
+ },
+ "key": "df4b0db4a27aee68",
+ "doc_id": "Facture_DOM_BASICWL",
+ "profile": "clean"
+}
